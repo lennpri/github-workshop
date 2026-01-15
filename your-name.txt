@@ -1,5 +1,7 @@
-purple
-white
+purple1
+white1
 work 2
 pink
-line 5
+line 7
+line5
+line4
