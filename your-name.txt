@@ -1,4 +1,2 @@
-hello, i am in git workshop
-my hobby is sleeping 
-.
-.
+purple
+white
